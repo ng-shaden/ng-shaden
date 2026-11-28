@@ -15,10 +15,10 @@ PS: This is my personal GitHub account. I use a separate business account for pr
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ng-shaden&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ng-shaden&theme=dark&no-frame=false&no-bg=true&margin-w=4)
+![test](https://github-profile-trophy.vercel.app/?username=ng-shaden&theme=dark&no-frame=false&no-bg=true&margin-w=4)
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ng-shaden&limit=5&theme=dark&combine_all_yearly_contributions=true)
+![msatracker](https://github-contributor-stats.vercel.app/api?username=ng-shaden&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
 
