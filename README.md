@@ -15,7 +15,7 @@ PS: This is my personal GitHub account. I use a separate business account for pr
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ng-shaden&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ### ⚒️ Current Side Project
-![](https://github.com/ng-shaden/MSATracker)
+![/](https://img.shields.io/badge/%2F-MSATracker-red?style=for-the-badge&logo=github)
 
 ---
 
