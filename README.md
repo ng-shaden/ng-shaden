@@ -17,8 +17,6 @@ PS: This is my personal GitHub account. I use a separate business account for pr
 ### ⚒️ Current Side Project
 [![/](https://img.shields.io/badge/%2F-MSATracker-red?style=for-the-badge&logo=github)](https://github.com/ng-shaden/MSATracker)
 
----
-
 ## 💰 You can help me by Donating
 [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/msatracker) [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/ShadenNg) 
   
