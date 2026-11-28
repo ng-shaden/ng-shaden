@@ -14,11 +14,8 @@ PS: This is my personal GitHub account. I use a separate business account for pr
 ![](https://streak-stats.demolab.com/?user=ng-shaden&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ng-shaden&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## 🏆 GitHub Trophies
-![test](https://github-profile-trophy.vercel.app/?username=ng-shaden&theme=dark&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![msatracker](https://github-contributor-stats.vercel.app/api?username=ng-shaden&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### ⚒️ Current Side Project
+![](https://github.com/ng-shaden/MSATracker)
 
 ---
 
